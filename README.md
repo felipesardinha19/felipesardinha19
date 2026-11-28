@@ -2,7 +2,7 @@
 
 ### Desenvolvedor focado em Dados, ETL e Automações
 
-Trabalho como **Analytics Engineering** no **Zé Delivery**. Com experiência em **ETL, automações e integrações de dados**, utilizando principalmente **Python, SQL e bancos relacionais**.
+Trabalho como **Analytics Engineer** no **Zé Delivery**. Com experiência em **ETL, automações e integrações de dados**, utilizando principalmente **Python, SQL e bancos relacionais**.
 
 Atualmente direciono minha carreira para **Analytics Engineering** e **Data Engineering**, com foco em construção de pipelines, modelagem analítica e dados confiáveis para apoiar decisões de negócio.
 
